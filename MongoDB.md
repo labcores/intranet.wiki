@@ -1,5 +1,4 @@
-<hr>
-
+***
 # MongoDB Configuration on LabCORES
 <p>LabCORES has a MongoDB service running locally on our project server / experiments workstation, Motumbo. The linux daemon is installed by the following structure: [Install MongoDB Community Edition on Ubuntu.](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/)<p>
 
@@ -21,4 +20,4 @@ The structure of files are inside the /data folder:
 2. logpath = /data/mongodb-log/mongod.log
 <p>
 
-<hr>
+***

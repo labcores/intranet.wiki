@@ -1,5 +1,5 @@
 ***
-# MongoDB Configuration on LabCORES
+# MongoDB Configuration inside LabCORES
 
 LabCORES has a MongoDB service running locally on our project server / experiments workstation, Motumbo. The linux daemon is installed by the following structure: [Install MongoDB Community Edition on Ubuntu.](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/)
 

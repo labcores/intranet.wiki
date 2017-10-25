@@ -25,4 +25,10 @@ The files to create Agenda (Pauta) and Minute (Ata) are in the Lab's Drive:
 1. [Template for Meeting Agendas](https://drive.google.com/open?id=1s8eIsTNQYIXybiLMwnXo1SGO1MmCwr_g8jkNQmT3op8)
 2. [Template for Meeting Minutes](https://drive.google.com/open?id=13SZWJ__2VaEEwZjWylyPgW6QfcH9lGIALH0-rL77J1U)
 
+## Events Photographs
+
+All the media generated at any event that the members participate are stored in the Lab's Drive folder: [LabCORES Photographs](https://drive.google.com/open?id=0B2O-yhL4pVXOWThseHRjVTYyaTA)
+
+This folder must be used to reference all media posted on the site: [labcores.github.io](labcores.github.io).
+
 ***

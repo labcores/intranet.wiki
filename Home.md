@@ -19,4 +19,10 @@ The itens can be download, but not modified. To create your own version of the p
 
 These stands are to prevent errors for everybody to use the same template.
 
+## Template for Meeting Agenda and Meeting Minute:
+The files to create Agenda (Pauta) and Minute (Ata) are in the Lab's Drive:
+
+1. [Template for Meeting Agendas](https://drive.google.com/open?id=1s8eIsTNQYIXybiLMwnXo1SGO1MmCwr_g8jkNQmT3op8)
+2. [Template for Meeting Minutes](https://drive.google.com/open?id=13SZWJ__2VaEEwZjWylyPgW6QfcH9lGIALH0-rL77J1U)
+
 ***

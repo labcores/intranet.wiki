@@ -22,6 +22,8 @@ The structure of files are inside the /data folder:
 
 ## Databases
 
+The pattern of the names are db_firstName_lastName. The older and not yet described by an owner, or not identified, are named: db_legacy_originalName.
+
 These are the databases we have (2017-10-26):
 
 |Database Name | Size | 
